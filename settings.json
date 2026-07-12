@@ -1,0 +1,23 @@
+{
+  "services": {
+    "academic-finder": {
+      "description": "学术文献搜索与下载（委托调用）",
+      "trigger": "/academic-finder",
+      "usage": "文献补插模式下调用"
+    }
+  },
+  "permissions": {
+    "browser": false,
+    "web_search": true,
+    "web_fetch": true,
+    "bash": {
+      "allow_python": true,
+      "allow_subprocess": true
+    }
+  },
+  "workflow": {
+    "max_agents_per_pipeline": 16,
+    "default_language": "zh",
+    "evidence_quality_labeling": true
+  }
+}
